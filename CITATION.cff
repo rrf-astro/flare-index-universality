@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or its results, please cite the Letter and this repository."
-title: "Code and results for: Is the flare-energy power-law index universal across cool dwarfs?"
+title: "Code and results for: Is the flare-energy power-law index universal across late-type dwarfs?"
 type: software
 # Para completar: given-names por extenso e orcid de cada autor, se desejado.
 authors:
@@ -13,6 +13,9 @@ authors:
   - family-names: Borin
     given-names: "A. M. S."
     affiliation: "Instituto Federal do Triângulo Mineiro, Brazil"
+  - family-names: Duarte
+    given-names: "T. S. S."
+    affiliation: "Universidade Federal do Cariri, Brazil"
   - family-names: "da Costa"
     given-names: "J. S."
     affiliation: "Universidade Federal do Rio Grande do Norte, Brazil"
